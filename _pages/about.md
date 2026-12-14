@@ -9,10 +9,10 @@ profile:
   image: profile_pic.jpg
   image_circular: true # crops the image to make it circular
   more_info: >
-    <p>Room 119, S.S. Bhatnagar Block</p>
-    <p>School of AI & Data Engineering</p>
-    <p>IIT Ropar, Rupnagar, Punjab 140001</p>
-    <p>suresh [at] iitrpr.ac.in</p>
+    <p>Room 119</p>
+    <p>S.S. Bhatnagar Block</p>
+    <p>IIT Ropar, Punjab</p>
+    <p>India 140001</p>
 
 news: true # includes a list of news items
 selected_papers: true # includes a list of papers marked as "selected={true}"
