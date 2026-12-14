@@ -3,8 +3,8 @@ layout: page
 permalink: /teaching/
 title: teaching
 description: Teaching and mentoring.
-nav: false
-nav_order: 6
+nav: true
+nav_order: 3
 ---
 
 ### Currently Teaching

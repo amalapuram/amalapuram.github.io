@@ -8,6 +8,11 @@ profile:
   align: right
   image: profile_pic.jpg
   image_circular: true # crops the image to make it circular
+  more_info: >
+    <p>Room 119, S.S. Bhatnagar Block</p>
+    <p>School of AI & Data Engineering</p>
+    <p>IIT Ropar, Rupnagar, Punjab 140001</p>
+    <p>suresh [at] iitrpr.ac.in</p>
 
 news: true # includes a list of news items
 selected_papers: true # includes a list of papers marked as "selected={true}"
@@ -20,3 +25,9 @@ My research centers on machine learning for security — building systems that c
 
 Before my Ph.D., I worked as a software development engineer at Oracle India Pvt. Ltd., Bangalore, and completed my M.Tech in Information Technology at IIT Kharagpur.
 
+### Research Areas
+
+- **Continual learning for security:** intrusion detection systems that keep learning new attacks without forgetting old ones
+- **Malware detection under concept drift:** Android and IoT malware, longitudinal benchmarks
+- **Learning with limited supervision:** semi-supervised and open-world learning for security data
+- **ML for networked systems:** anomaly detection for O-RAN and edge deployments, federated learning

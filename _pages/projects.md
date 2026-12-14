@@ -1,10 +1,10 @@
 ---
 layout: page
-title: projects
-permalink: /projects/
+title: research
+permalink: /research/
 description: Research on continual learning for network security.
-nav: false
-nav_order: 3
+nav: true
+nav_order: 1
 display_categories: [research]
 horizontal: false
 ---
