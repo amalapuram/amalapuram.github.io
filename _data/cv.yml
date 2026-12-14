@@ -45,6 +45,10 @@
 - title: Research Interests
   type: nested_list
   contents:
+    - title: Current focus
+      items:
+        - Agentic AI security
+        - AI for security operations centers (SOCs)
     - title: Machine learning and its application to security
       items:
         - Continual learning, intrusion and malware detection
@@ -74,7 +78,7 @@
     - title: Reviewing
       items:
         - ICDCS 2025, NeurIPS 2025, ICLR 2026, ACM MobiCom 2026
-        - IEEE TMC, IEEE TNSM, IEEE Communications Letters
+        - IEEE TMC, IEEE TNSM, IEEE TNSE, IEEE TDSC, IEEE Communications Letters
         - Computers & Security, ICVGIP, Complex & Intelligent Systems
     - title: Mentoring
       items:

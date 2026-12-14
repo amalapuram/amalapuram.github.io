@@ -10,7 +10,7 @@ nav_order: 4
 ### Reviewing
 
 - **Conferences:** ICDCS 2025, NeurIPS 2025, ICLR 2026, ACM MobiCom 2026
-- **Journals:** IEEE Transactions on Mobile Computing (TMC), IEEE Transactions on Network and Service Management (TNSM), IEEE Communications Letters, Computers & Security, Complex & Intelligent Systems
+- **Journals:** IEEE Transactions on Mobile Computing (TMC), IEEE Transactions on Network and Service Management (TNSM), IEEE Transactions on Network Science and Engineering (TNSE), IEEE Transactions on Dependable and Secure Computing (TDSC), IEEE Communications Letters, Computers & Security, Complex & Intelligent Systems
 - **Other:** ICVGIP
 
 ### Honors and Awards
