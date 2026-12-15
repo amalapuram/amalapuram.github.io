@@ -13,7 +13,7 @@ nav_order: 5
 - **Department member, ACR-UGS**
 - **Initiated an AI & Security Reading Group:** institute-level, with members from B.Tech, M.Tech and Ph.D. programs
 - **Design team member, Deploy AI event**, December 2026
-- **Resource person, AI training:** for government auditors, Office of the AG (A&E) Punjab, Audit Awareness Week, 20 November 2026
+- **Resource person, AI training:** for government auditors, Office of the AG (A&E) Punjab, Audit Awareness Week
 
 ### Reviewing
 
