@@ -27,9 +27,6 @@ Before my Ph.D., I worked as a software development engineer at Oracle India Pvt
 
 ### Research Areas
 
-- **Agentic AI security:** securing LLM-based agents and agentic AI systems
-- **AI for Security Operations Centers:** automating detection, triage and response in SOCs
-- **Continual learning for security:** intrusion detection systems that keep learning new attacks without forgetting old ones
-- **Malware detection under concept drift:** Android and IoT malware, longitudinal benchmarks
-- **Learning with limited supervision:** semi-supervised and open-world learning for security data
-- **ML for networked systems:** anomaly detection for O-RAN and edge deployments, federated learning
+- **[Agentic AI security & AI for SOCs]({{ '/research/#agentic' | relative_url }})** (current focus): securing LLM-based agents, and using AI to automate detection, triage and response in Security Operations Centers
+- **[Adaptive network intrusion & anomaly detection]({{ '/research/#nids' | relative_url }})**: continual, semi-supervised and open-world learning for evolving network threats, including O-RAN
+- **[Malware detection under concept drift]({{ '/research/#malware' | relative_url }})**: longitudinal benchmarks, label-efficient adaptation and federated detection for IoT
