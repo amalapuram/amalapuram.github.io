@@ -5,22 +5,12 @@ title: students & reading group
 description: Students I work with, and the AI & Security Reading Group at IIT Ropar.
 nav: true
 nav_order: 4
+nav_title: "students<br>reading group"
 ---
 
 ### Past Summer Interns
 
-<table class="table table-sm table-borderless">
-  <tbody>
-    <tr>
-      <td style="width:35%"><strong>Anirudh Jaggi</strong></td>
-      <td>Worked on <a href="{{ '/research/#nids' | relative_url }}">CoLD++</a>, a collaborative label-denoising framework for network intrusion detection (NTC-R workshop, ACM CoNEXT 2026)</td>
-    </tr>
-    <tr>
-      <td><strong>Jinal Patel</strong></td>
-      <td>Worked on <a href="{{ '/research/#nids' | relative_url }}">CoLD++</a>, a collaborative label-denoising framework for network intrusion detection (NTC-R workshop, ACM CoNEXT 2026)</td>
-    </tr>
-  </tbody>
-</table>
+**Anirudh Jaggi** and **Jinal Patel** worked on [CoLD++]({{ '/research/#nids' | relative_url }}), a collaborative label-denoising framework for network intrusion detection, published at the NTC-R workshop at ACM CoNEXT 2026.
 
 ---
 
@@ -44,7 +34,7 @@ The AI & Security Reading Group meets to read and discuss **recent research pape
     <ul>
       <li>Kanak</li>
       <li>Anmol Pandey</li>
-      <li>Saudeep Das</li>
+      <li>Soudip Das</li>
     </ul>
   </div>
 </div>
