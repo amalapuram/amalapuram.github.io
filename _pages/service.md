@@ -4,7 +4,7 @@ permalink: /service/
 title: service & awards
 description: Academic service, honors and awards.
 nav: true
-nav_order: 6
+nav_order: 5
 ---
 
 ### Reviewing

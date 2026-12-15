@@ -1,8 +1,8 @@
 ---
 layout: page
 permalink: /students/
-title: students
-description: Students I work with at IIT Ropar.
+title: students & reading group
+description: Students I work with, and the AI & Security Reading Group at IIT Ropar.
 nav: true
 nav_order: 4
 ---
@@ -21,6 +21,35 @@ nav_order: 4
     </tr>
   </tbody>
 </table>
+
+---
+
+<h3 id="reading-group">AI &amp; Security Reading Group</h3>
+
+The AI & Security Reading Group meets to read and discuss **recent research papers at the intersection of AI and security**, with a special focus on **agentic AI security** and **AI for Security Operations Centers (SOCs)**.
+
+#### Current Members
+
+<div class="row">
+  <div class="col-sm-6">
+    <h5>Undergraduate (B.Tech), IIT Ropar</h5>
+    <ul>
+      <li>Anand Koppireddy</li>
+      <li>A. Bharat Kumar Reddy</li>
+      <li>Sandesh Jadhav</li>
+    </ul>
+  </div>
+  <div class="col-sm-6">
+    <h5>Postgraduate (M.Tech), IIT Ropar</h5>
+    <ul>
+      <li>Kanak</li>
+      <li>Anmol Pandey</li>
+      <li>Saudeep Das</li>
+    </ul>
+  </div>
+</div>
+
+IIT Ropar students interested in AI and security are welcome to join. Email suresh [at] iitrpr [dot] ac [dot] in.
 
 ---
 
