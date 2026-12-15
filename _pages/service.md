@@ -7,19 +7,18 @@ nav: true
 nav_order: 5
 ---
 
-### Institute Responsibilities
+### Institute Responsibilities (IIT Ropar)
 
 - **Member, M.Tech (AI) curriculum design:** revised the curriculum and added new subjects
 - **Department member, ACR-UGS**
 - **Initiated an AI & Security Reading Group:** institute-level, with members from B.Tech, M.Tech and Ph.D. programs
-- **Design team member, Deploy AI event**, December 2026
+- **Faculty coordinator, design team, Deploy AI**, December 2026
 - **Resource person, AI training:** for government auditors, Office of the AG (A&E) Punjab, Audit Awareness Week
 
 ### Reviewing
 
-- **Conferences:** ICDCS 2025, NeurIPS 2025, ICLR 2026, ACM MobiCom 2026
+- **Conferences:** ICDCS 2025, NeurIPS (2025, 2026), ICLR 2026, ACM MobiCom 2026
 - **Journals:** IEEE Transactions on Mobile Computing (TMC), IEEE Transactions on Network and Service Management (TNSM), IEEE Transactions on Network Science and Engineering (TNSE), IEEE Transactions on Dependable and Secure Computing (TDSC), IEEE Communications Letters, Computers & Security, Complex & Intelligent Systems
-- **Other:** ICVGIP
 
 ### Honors and Awards
 

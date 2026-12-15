@@ -2,12 +2,12 @@
 layout: page
 title: research
 permalink: /research/
-description: Machine learning for security, from adaptive intrusion and malware detection to securing agentic AI.
+description: AI security: securing agentic AI, AI for security operations, and ML-based threat detection.
 nav: true
 nav_order: 1
 ---
 
-My research builds **machine learning systems that keep working as threats change**. Real security data shifts constantly: new attacks appear, benign behaviour drifts, labels are scarce or noisy, and classes are badly imbalanced. My work designs learning methods that hold up under these conditions, and increasingly asks how AI itself can be secured and put to work inside security operations.
+My research is on **AI security**, with a current focus on **securing LLM-based agentic AI systems** and **using AI agents to strengthen security operations**. As LLM agents gain the ability to read untrusted content, call tools and act autonomously, they open new attack surfaces; at the same time, Security Operations Centers need automation that analysts can trust. I work on both sides: making agentic AI robust against attack, and building agentic systems that detect, investigate and respond to threats. This builds on my earlier work on machine learning for network intrusion and malware detection.
 
 <p class="text-muted">
 Jump to:
@@ -22,9 +22,9 @@ For the full, up-to-date list, see <a href="https://scholar.google.com/citations
 
 <h2 id="agentic">Agentic AI Security &amp; AI for Security Operations Centers <span class="badge badge-pill" style="background:var(--global-theme-color);color:#fff;font-size:0.5em;vertical-align:middle;">current focus</span></h2>
 
-LLM-based agents now read email, browse the web, call tools and act on systems, which opens new attack surfaces such as prompt injection, tool misuse and unsafe autonomy. In parallel, Security Operations Centers are overwhelmed by alert volume. I study **how to secure agentic AI systems** and **how AI agents can safely automate SOC work**: detection, alert triage, investigation and response.
-
-<p class="text-muted"><em>Work in progress. Publications coming soon.</em></p>
+- **Security of LLM agents:** attacks on agentic AI systems, such as prompt injection, tool misuse and unsafe autonomous actions, and defenses that keep agents reliable when they process untrusted inputs.
+- **Agentic AI for SOCs:** AI agents that assist analysts with alert triage, investigation and incident response, reducing alert fatigue while keeping humans in control.
+- **Agentic network intrusion detection:** combining learned intrusion detectors with LLM agents that investigate, correlate and explain network alerts.
 
 ---
 
