@@ -5,7 +5,7 @@ title: students & reading group
 description: Students I work with, and the AI & Security Reading Group at IIT Ropar.
 nav: true
 nav_order: 4
-nav_title: "students<br>reading group"
+nav_title: "students &amp;<br>reading group"
 ---
 
 ### Past Summer Interns
