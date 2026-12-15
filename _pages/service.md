@@ -26,4 +26,3 @@ nav_order: 5
 - **2024:** 1st prize (INR 1,00,000), Malware Analysis Hackathon, IIT Madras (team lead)
 - **2023–2024:** NeurIPS 2023 Scholar Award
 - **2023–2024:** Travel grants: Google Travel Grant (NeurIPS 2023), ACM Travel Grant (IEEE INFOCOM 2024), COMSNETS 2024 International Travel Award (LRN Foundation)
-- **2019–2024:** Ph.D. Fellowship, Ministry of Education, Government of India
