@@ -215,7 +215,7 @@ ul.task-list input[type="checkbox"] {
   margin-right: 1rem;
 }
 
-@media (min-width: 576px) {
+@media (min-width: 992px) {
   .profile {
     width: 30%;
 
@@ -1120,7 +1120,7 @@ swiper-container {
 }
 
 // Keep menu labels on one line (two-line labels use an explicit <br>)
-@media (min-width: 576px) {
+@media (min-width: 992px) {
   .navbar-nav .nav-item .nav-link {
     white-space: nowrap;
   }
