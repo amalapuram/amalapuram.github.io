@@ -7,6 +7,14 @@ nav: true
 nav_order: 5
 ---
 
+### Institute Responsibilities
+
+- **Member, M.Tech (AI) curriculum design:** revised the curriculum and added new subjects
+- **Department member, ACR-UGS**
+- **Initiated an AI & Security Reading Group:** institute-level, with members from B.Tech, M.Tech and Ph.D. programs
+- **Co-organizer, Deploy AI event:** design and publicity team; workshop, 7–21 December 2026
+- **Resource person, AI training:** for government auditors, Office of the AG (A&E) Punjab, Audit Awareness Week, 20 November 2026
+
 ### Reviewing
 
 - **Conferences:** ICDCS 2025, NeurIPS 2025, ICLR 2026, ACM MobiCom 2026
