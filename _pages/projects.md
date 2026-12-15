@@ -2,7 +2,7 @@
 layout: page
 title: research
 permalink: /research/
-description: AI security: securing agentic AI, AI for security operations, and ML-based threat detection.
+description: "AI security: securing agentic AI, AI for security operations, and ML-based threat detection."
 nav: true
 nav_order: 1
 ---
