@@ -10,7 +10,7 @@ nav_order: 5
 ### Institute Responsibilities (IIT Ropar)
 
 - **Member, M.Tech (AI) curriculum design:** revised the curriculum and added new subjects
-- **Department member, ACR-UGS**
+- **Member, AC-UGS committee**
 - **Initiated an AI & Security Reading Group:** institute-level, with members from B.Tech, M.Tech and Ph.D. programs
 - **Faculty coordinator, design team, Deploy AI**, December 2026
 - **Resource person, AI training:** for government auditors, Office of the AG (A&E) Punjab, Audit Awareness Week
