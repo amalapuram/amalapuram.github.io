@@ -23,7 +23,7 @@ I am an Assistant Professor at the School of Artificial Intelligence & Data Engi
 
 My research centers on machine learning for security. More recently, I have been exploring **AI-driven automation for Security Operations Centers (SOCs)** and the **security of agentic AI systems**, including LLM-based agents. My earlier work focused on continual learning, anomaly and intrusion detection, and malware detection, designing ML techniques that handle class imbalance, concept drift, and limited supervision.
 
-Before my Ph.D., I worked as a software development engineer at Oracle India Pvt. Ltd., Bangalore, and completed my M.Tech in Information Technology at IIT Kharagpur.
+Before my Ph.D., I worked as a software development engineer at Oracle India Pvt. Ltd., Bangalore. I hold an M.Tech from IIT Kharagpur and a B.Tech from Bapatla Engineering College.
 
 ### Research Areas
 
