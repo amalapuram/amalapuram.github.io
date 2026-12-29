@@ -1,0 +1,208 @@
+<div class="research-banner">
+<svg viewBox="0 0 1000 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="rb-title rb-desc" preserveAspectRatio="xMidYMid meet">
+  <title id="rb-title">Research areas</title>
+  <desc id="rb-desc">Animated scene: an AI agent whose shield blocks a prompt-injection attack, an AI-assisted security operations dashboard triaging alerts, a network in which an agent flags a malicious packet, and a malware detector adapting as the data distribution drifts.</desc>
+  <defs>
+    <linearGradient id="rb-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1a35"/>
+      <stop offset="1" stop-color="#11305c"/>
+    </linearGradient>
+    <pattern id="rb-grid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M25 0H0V25" fill="none" stroke="#4fd1ff" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <filter id="rb-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <!-- network edges used for packet motion -->
+    <path id="rb-e1" d="M540 90 L625 65"/>
+    <path id="rb-e2" d="M625 65 L705 105"/>
+    <path id="rb-e3" d="M540 90 L570 175"/>
+    <path id="rb-e4" d="M570 175 L655 160"/>
+    <path id="rb-e5" d="M655 160 L705 105"/>
+    <path id="rb-e6" d="M655 160 L720 195"/>
+    <path id="rb-bad" d="M540 90 L570 175 L655 160"/>
+  </defs>
+
+  <rect width="1000" height="300" fill="url(#rb-bg)"/>
+  <rect width="1000" height="300" fill="url(#rb-grid)"/>
+
+  <!-- panel separators -->
+  <g stroke="#4fd1ff" stroke-opacity="0.15" stroke-dasharray="4 6">
+    <line x1="250" y1="30" x2="250" y2="250"/>
+    <line x1="500" y1="30" x2="500" y2="250"/>
+    <line x1="750" y1="30" x2="750" y2="250"/>
+  </g>
+
+  <!-- ========== Panel 1: Agentic AI security ========== -->
+  <g>
+    <!-- tools the agent uses -->
+    <g stroke="#4fd1ff" stroke-width="1.5" fill="none" stroke-dasharray="4 4">
+      <path d="M150 115 L195 65"><animate attributeName="stroke-dashoffset" from="16" to="0" dur="1s" repeatCount="indefinite"/></path>
+      <path d="M165 135 L215 135"><animate attributeName="stroke-dashoffset" from="16" to="0" dur="1.2s" repeatCount="indefinite"/></path>
+      <path d="M150 160 L195 205"><animate attributeName="stroke-dashoffset" from="16" to="0" dur="0.9s" repeatCount="indefinite"/></path>
+    </g>
+    <!-- tool icons -->
+    <g fill="#0f2a52" stroke="#4fd1ff" stroke-width="1.5">
+      <circle cx="205" cy="55" r="15"/>
+      <rect x="213" y="122" width="28" height="26" rx="4"/>
+      <circle cx="205" cy="215" r="15"/>
+    </g>
+    <g fill="none" stroke="#e6f1ff" stroke-width="1.3">
+      <!-- globe -->
+      <circle cx="205" cy="55" r="8"/><path d="M197 55h16M205 47c-4 5-4 11 0 16M205 47c4 5 4 11 0 16"/>
+      <!-- terminal -->
+      <path d="M219 130l5 4-5 4M227 141h8"/>
+      <!-- database -->
+      <ellipse cx="205" cy="209" rx="7" ry="3"/><path d="M198 209v12c0 2 14 2 14 0v-12"/>
+    </g>
+    <!-- agent -->
+    <g filter="url(#rb-glow)">
+      <rect x="100" y="110" width="65" height="52" rx="12" fill="#13396b" stroke="#4fd1ff" stroke-width="2"/>
+      <line x1="132" y1="110" x2="132" y2="98" stroke="#4fd1ff" stroke-width="2"/>
+      <circle cx="132" cy="95" r="4" fill="#3ddc97"><animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/></circle>
+      <g fill="#4fd1ff">
+        <rect x="114" y="128" width="10" height="10" rx="2"><animate attributeName="height" values="10;1;10;10;10" keyTimes="0;0.05;0.1;0.8;1" dur="4s" repeatCount="indefinite"/></rect>
+        <rect x="141" y="128" width="10" height="10" rx="2"><animate attributeName="height" values="10;1;10;10;10" keyTimes="0;0.05;0.1;0.8;1" dur="4s" repeatCount="indefinite"/></rect>
+      </g>
+      <path d="M118 150 q14 7 28 0" stroke="#4fd1ff" stroke-width="2" fill="none"/>
+    </g>
+    <!-- shield -->
+    <path d="M78 112 l18 7 v16 c0 12 -9 20 -18 24 c-9 -4 -18 -12 -18 -24 v-16 z" fill="#3ddc97" fill-opacity="0.15" stroke="#3ddc97" stroke-width="2">
+      <animate attributeName="fill-opacity" values="0.15;0.15;0.6;0.15" keyTimes="0;0.55;0.62;1" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M71 136 l5 5 l10 -10" stroke="#3ddc97" stroke-width="2" fill="none"/>
+    <!-- prompt-injection packet -->
+    <g>
+      <rect x="-28" y="128" width="26" height="18" rx="3" fill="#ff5d73"/>
+      <text x="-15" y="141" font-size="10" font-family="monospace" fill="#fff" text-anchor="middle">!&gt;_</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;78 0;78 0" keyTimes="0;0.58;1" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.58;0.68;1" dur="3s" repeatCount="indefinite"/>
+    </g>
+    <text x="125" y="268" class="rb-label">Agentic AI Security</text>
+    <text x="125" y="285" class="rb-sub">guarding LLM agents from prompt injection</text>
+  </g>
+
+  <!-- ========== Panel 2: AI for SOC ========== -->
+  <g>
+    <rect x="290" y="45" width="170" height="125" rx="8" fill="#0d2449" stroke="#4fd1ff" stroke-width="2"/>
+    <rect x="290" y="45" width="170" height="18" rx="8" fill="#13396b"/>
+    <text x="300" y="58" font-size="9" font-family="monospace" fill="#9fc3e8">SOC · alert queue</text>
+    <circle cx="448" cy="54" r="3.5" fill="#ff5d73"><animate attributeName="opacity" values="1;0.2;1" dur="1s" repeatCount="indefinite"/></circle>
+    <!-- alert rows -->
+    <g font-size="9" font-family="monospace" fill="#c9dcf2">
+      <g>
+        <circle cx="305" cy="80" r="4" fill="#ffc857"><animate attributeName="fill" values="#ffc857;#ffc857;#3ddc97;#3ddc97" keyTimes="0;0.15;0.2;1" dur="4s" repeatCount="indefinite"/></circle>
+        <rect x="315" y="76" width="95" height="7" rx="3" fill="#2a4e80"/>
+        <text x="418" y="83">auth</text>
+      </g>
+      <g>
+        <circle cx="305" cy="100" r="4" fill="#ffc857"><animate attributeName="fill" values="#ffc857;#ffc857;#ff5d73;#ff5d73" keyTimes="0;0.38;0.43;1" dur="4s" repeatCount="indefinite"/></circle>
+        <rect x="315" y="96" width="80" height="7" rx="3" fill="#2a4e80"/>
+        <text x="418" y="103">c2</text>
+      </g>
+      <g>
+        <circle cx="305" cy="120" r="4" fill="#ffc857"><animate attributeName="fill" values="#ffc857;#ffc857;#3ddc97;#3ddc97" keyTimes="0;0.6;0.65;1" dur="4s" repeatCount="indefinite"/></circle>
+        <rect x="315" y="116" width="100" height="7" rx="3" fill="#2a4e80"/>
+        <text x="418" y="123">dns</text>
+      </g>
+      <g>
+        <circle cx="305" cy="140" r="4" fill="#ffc857"><animate attributeName="fill" values="#ffc857;#ffc857;#3ddc97;#3ddc97" keyTimes="0;0.82;0.87;1" dur="4s" repeatCount="indefinite"/></circle>
+        <rect x="315" y="136" width="70" height="7" rx="3" fill="#2a4e80"/>
+        <text x="418" y="143">scan</text>
+      </g>
+    </g>
+    <!-- triage scan line -->
+    <rect x="294" y="70" width="162" height="2" fill="#4fd1ff" opacity="0.8" filter="url(#rb-glow)">
+      <animate attributeName="y" values="70;150;70" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <!-- stand -->
+    <path d="M365 170 v14 M340 186 h50" stroke="#4fd1ff" stroke-width="2"/>
+    <!-- small agent badge -->
+    <g transform="translate(455 195)">
+      <rect x="-14" y="-11" width="28" height="22" rx="6" fill="#13396b" stroke="#4fd1ff" stroke-width="1.5"/>
+      <rect x="-8" y="-4" width="5" height="5" fill="#4fd1ff"/><rect x="3" y="-4" width="5" height="5" fill="#4fd1ff"/>
+      <animateTransform attributeName="transform" type="translate" values="455 195;455 189;455 195" dur="2s" repeatCount="indefinite"/>
+    </g>
+    <text x="300" y="205" font-size="10" font-family="monospace" fill="#3ddc97">auto-triaged ✓</text>
+    <text x="375" y="268" class="rb-label">AI for Security Operations</text>
+    <text x="375" y="285" class="rb-sub">agents that triage, investigate, respond</text>
+  </g>
+
+  <!-- ========== Panel 3: agentic network intrusion detection ========== -->
+  <g>
+    <g stroke="#4fd1ff" stroke-opacity="0.45" stroke-width="1.5">
+      <use href="#rb-e1"/><use href="#rb-e2"/><use href="#rb-e3"/><use href="#rb-e4"/><use href="#rb-e5"/><use href="#rb-e6"/>
+    </g>
+    <g fill="#13396b" stroke="#4fd1ff" stroke-width="2">
+      <circle cx="540" cy="90" r="11"/><circle cx="625" cy="65" r="11"/><circle cx="705" cy="105" r="11"/>
+      <circle cx="570" cy="175" r="11"/><circle cx="720" cy="195" r="11"/>
+    </g>
+    <!-- monitored node with detection ring -->
+    <circle cx="655" cy="160" r="13" fill="#13396b" stroke="#3ddc97" stroke-width="2.5"/>
+    <circle cx="655" cy="160" r="13" fill="none" stroke="#ff5d73" stroke-width="2" opacity="0">
+      <animate attributeName="r" values="13;13;30" keyTimes="0;0.7;1" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.69;0.72;1" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <!-- benign packets -->
+    <g fill="#3ddc97">
+      <circle r="4"><animateMotion dur="2.2s" repeatCount="indefinite"><mpath href="#rb-e1"/></animateMotion></circle>
+      <circle r="4"><animateMotion dur="2.6s" repeatCount="indefinite" begin="0.5s"><mpath href="#rb-e2"/></animateMotion></circle>
+      <circle r="4"><animateMotion dur="2s" repeatCount="indefinite" begin="0.3s"><mpath href="#rb-e5"/></animateMotion></circle>
+      <circle r="4"><animateMotion dur="2.4s" repeatCount="indefinite" begin="1s"><mpath href="#rb-e6"/></animateMotion></circle>
+    </g>
+    <!-- malicious packet caught at monitored node -->
+    <rect x="-5" y="-5" width="10" height="10" fill="#ff5d73" transform="rotate(45)">
+      <animateMotion dur="3s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.7;1" calcMode="linear"><mpath href="#rb-bad"/></animateMotion>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.7;0.78;1" dur="3s" repeatCount="indefinite"/>
+    </rect>
+    <text x="672" y="145" font-size="10" font-family="monospace" fill="#ff5d73" opacity="0">BLOCKED
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.7;0.74;0.95;1" dur="3s" repeatCount="indefinite"/>
+    </text>
+    <text x="625" y="268" class="rb-label">Agentic Intrusion Detection</text>
+    <text x="625" y="285" class="rb-sub">learning detectors + LLM investigators</text>
+  </g>
+
+  <!-- ========== Panel 4: malware under concept drift ========== -->
+  <g>
+    <path d="M780 200 H975 M780 200 V50" stroke="#9fc3e8" stroke-width="1.5" fill="none"/>
+    <text x="975" y="214" font-size="9" font-family="monospace" fill="#9fc3e8" text-anchor="end">time →</text>
+    <!-- drifting malware distribution -->
+    <path fill="#ff5d73" fill-opacity="0.2" stroke="#ff5d73" stroke-width="2"
+      d="M780 200 C810 200 820 90 845 90 C870 90 880 200 910 200 Z">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite"
+        values="M780 200 C810 200 820 90 845 90 C870 90 880 200 910 200 Z;
+                M840 200 C870 200 880 110 905 110 C930 110 940 200 970 200 Z;
+                M780 200 C810 200 820 90 845 90 C870 90 880 200 910 200 Z"/>
+    </path>
+    <!-- adapting decision boundary -->
+    <line x1="820" y1="55" x2="820" y2="200" stroke="#3ddc97" stroke-width="2.5" stroke-dasharray="6 4">
+      <animate attributeName="x1" values="820;880;820" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="820;880;820" dur="6s" repeatCount="indefinite"/>
+    </line>
+    <!-- new samples -->
+    <g fill="#ffc857">
+      <circle cx="900" cy="80" r="3.5"><animate attributeName="cy" values="40;150" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="2s" repeatCount="indefinite"/></circle>
+      <circle cx="935" cy="80" r="3.5"><animate attributeName="cy" values="40;160" dur="2.5s" begin="0.7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="2.5s" begin="0.7s" repeatCount="indefinite"/></circle>
+      <circle cx="865" cy="80" r="3.5"><animate attributeName="cy" values="40;140" dur="2.2s" begin="1.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="2.2s" begin="1.3s" repeatCount="indefinite"/></circle>
+    </g>
+    <text x="875" y="268" class="rb-label">Malware under Concept Drift</text>
+    <text x="875" y="285" class="rb-sub">detectors that keep learning</text>
+  </g>
+
+  <!-- bottom data ticker -->
+  <g opacity="0.7">
+    <g>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-50 0" dur="1.5s" repeatCount="indefinite"/>
+      {% for i in (0..21) %}<rect x="{{ i | times: 50 }}" y="243" width="20" height="4" rx="2" fill="{% assign m = i | modulo: 7 %}{% if m == 3 %}#ff5d73{% else %}#3ddc97{% endif %}"/>{% endfor %}
+    </g>
+  </g>
+</svg>
+</div>
+<style>
+  .research-banner { margin: 0 0 1.5rem; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 18px rgba(10, 26, 53, 0.25); line-height: 0; }
+  .research-banner svg { width: 100%; height: auto; display: block; }
+  .research-banner .rb-label { font: 600 14px/1 sans-serif; fill: #e6f1ff; text-anchor: middle; }
+  .research-banner .rb-sub { font: 10.5px/1 sans-serif; fill: #9fc3e8; text-anchor: middle; }
+  @media (max-width: 576px) { .research-banner .rb-sub { display: none; } }
+</style>
