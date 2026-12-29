@@ -4,3 +4,26 @@
 
 "PhysRev":
   url: https://journals.aps.org/
+
+"NeurIPS":
+  color: "#5b2c91"
+"ICLR":
+  color: "#2b6cb0"
+"INFOCOM":
+  color: "#00629b"
+"TAISP":
+  color: "#c0392b"
+"COMSNETS":
+  color: "#16794c"
+"ICDMW":
+  color: "#b7791f"
+"CNS":
+  color: "#2f855a"
+"CoNEXT-W":
+  color: "#6b46c1"
+"ICC-W":
+  color: "#2c5282"
+"AIMLSys":
+  color: "#975a16"
+"arXiv":
+  color: "#b31b1b"

@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-#subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Moto. Etc.
+subtitle: <span class="rb-tagline">Working on <span class="rb-rot" id="rb-rot">securing agentic AI systems</span></span>
 
 profile:
   align: right
