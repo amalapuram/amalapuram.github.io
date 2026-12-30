@@ -14,8 +14,6 @@ layout: default
     <p class="desc">{{ page.subtitle }}</p>
   </header>
 
-  {% if page.research_banner %}{% include research_banner.liquid %}{% endif %}
-
   <article>
     {% if page.profile %}
       <div class="profile float-{% if page.profile.align == 'left' %}left{% else %}right{% endif %}">
@@ -41,6 +39,8 @@ layout: default
     {% endif %}
 
     <div class="clearfix">{{ content }}</div>
+
+    {% if page.research_banner %}<div class="rb-wrap">{% include research_banner.liquid %}</div>{% endif %}
 
     <!-- News -->
     {% if page.news and site.announcements.enabled %}
