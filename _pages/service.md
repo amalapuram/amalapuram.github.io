@@ -9,6 +9,7 @@ nav_order: 5
 
 ### Institute Responsibilities (IIT Ropar)
 
+- **Timetable coordinator, School of AI & Data Engineering**
 - **Member, M.Tech (AI) curriculum design:** revised the curriculum and added new subjects
 - **Member, AC-UGS committee**
 - **Initiated an AI & Security Reading Group:** institute-level, with members from B.Tech, M.Tech and Ph.D. programs
